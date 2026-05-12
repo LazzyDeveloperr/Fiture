@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-deep-bg: #080810;
+  --color-card-bg: #14141B;
+  --color-surface: #1E1E28;
+  --color-neon-purple: #7C3AED;
+  --color-neon-pink: #EC4899;
+  --color-neon-orange: #FB923C;
+  --color-text-light: #EDEDED;
+  --font-poppins: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--color-deep-bg);
+  color: var(--color-text-light);
+  font-family: var(--font-poppins);
+  overflow-x: hidden;
+}
+
+/* Gradient text utility */
+.text-gradient {
+  background: linear-gradient(to right, var(--color-neon-purple), var(--color-neon-pink), var(--color-neon-orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(to right, var(--color-neon-purple), var(--color-neon-pink), var(--color-neon-orange));
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.4);
+}
